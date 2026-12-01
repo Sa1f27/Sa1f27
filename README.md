@@ -72,11 +72,11 @@ Hyderabad, Feb to Aug 2025
       <code>Next.js</code> <code>Supabase</code> <code>Whisper</code> <code>ElevenLabs</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Sa1f27/GraphRAG"><img src="https://huzaifah-dev.vercel.app/projects/graph-rag.jpg" alt="Graph RAG screenshot" width="100%" /></a>
+      <a href="https://github.com/Sa1f27/GraphRAG"><img src="https://huzaifah-dev.vercel.app/projects/graph-rag-landing.webp" alt="Graph RAG: a question, the medical concepts found in it, the articles indexed with them and the cited verdict" width="100%" /></a>
       <h3><a href="https://github.com/Sa1f27/GraphRAG">Graph RAG</a></h3>
-      Hybrid retrieval for medical question answering: vector search refined by a MeSH knowledge graph, so every answer traces back to its sources.
+      A RAG system measured on 500 expert-answered questions: hybrid search, a medical knowledge graph and a reranker over 62,000 PubMed abstracts. Finds the right source for 81% of plain-language questions, against 45% for keyword search, and cites every sentence.
       <br /><br />
-      <code>Weaviate</code> <code>RDFLib</code> <code>Databricks</code> <code>OpenAI</code>
+      <code>pgvector</code> <code>MedCPT</code> <code>Knowledge graph</code> <code>FastAPI</code> <code>MCP</code> <code>React</code>
     </td>
   </tr>
 </table>
