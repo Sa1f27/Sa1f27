@@ -1,4 +1,4 @@
-<img src="https://huzaifah-dev.vercel.app/github-banner.png?v=2" alt="Huzaifah. AI engineer: I build AI agents, LLM systems and the backends that run them in production. Specialty: voice agents." width="100%" />
+<img src="https://huzaifah-dev.vercel.app/github-banner.png?v=3" alt="Huzaifah, AI engineer. AI agents, voice agents and backend systems." width="100%" />
 
 I build AI agents, LLM systems and the backends that run them in production. My specialty is voice agents, AI that holds real phone conversations at scale. Based in Hyderabad, India, working remotely.
 
@@ -6,7 +6,7 @@ You can find more on my [portfolio](https://huzaifah-dev.vercel.app), [LinkedIn]
 
 <br />
 
-<img src="https://huzaifah-dev.vercel.app/github-capabilities.png?v=2" alt="What I build. AI agents and LLM systems: agents that use tools and act on real systems, tool calling, MCP, multi-agent workflows, RAG over your own data, and ML models from training to deployment. Voice agents, my specialty: agents that hold real phone and web conversations, with telephony, real-time speech, turn-taking and detection of voicemail, IVRs and call screeners. Production AI infrastructure: backends and agent fleets that scale with load, with async APIs, autoscaling on custom metrics, concurrency limits, CI/CD and monitoring on AWS." width="100%" />
+<img src="https://huzaifah-dev.vercel.app/github-capabilities.png?v=3" alt="AI agents: LLM agents that use tools and act on real systems, with tool calling, MCP, multi-agent workflows, and RAG measured against a benchmark. Voice agents, my specialty: agents that hold phone and web conversations, with telephony, turn-taking, interruptions, and telling a person from a voicemail. Backend systems: backends and agent fleets that scale with load, with async APIs, autoscaling on custom metrics, CI/CD and monitoring on AWS." width="100%" />
 
 ## Experience
 
@@ -49,11 +49,11 @@ Hyderabad, Feb to Aug 2025
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Sa1f27/Live-Agent"><img src="https://huzaifah-dev.vercel.app/projects/live-agent-call.webp" alt="Live Agent: a voice conversation, with the project it is talking about on screen and its reply time" width="100%" /></a>
+      <a href="https://github.com/Sa1f27/Live-Agent"><img src="https://huzaifah-dev.vercel.app/projects/live-agent-call.webp?v=3" alt="Live Agent during a call: the voice drawn live, the project it is talking about and the time of the last reply" width="100%" /></a>
       <h3><a href="https://github.com/Sa1f27/Live-Agent">Live Agent</a></h3>
-      A real-time voice agent on LiveKit Agents and Gemini Live that answers as me. Tool calls open the project under discussion, every reply is timed, and an LLM judge tests its answers in CI. <a href="https://huzaifah-dev.vercel.app/voice">Try it live</a>.
+      An open-source voice agent for the browser over WebRTC and the phone over SIP. You write the prompt and bring your LLM key and phone line. It tells a person from a voicemail and times every reply. <a href="https://huzaifah-dev.vercel.app/voice">Talk to the one that answers as me</a>.
       <br /><br />
-      <code>LiveKit Agents</code> <code>WebRTC</code> <code>Gemini Live</code> <code>React</code>
+      <code>LiveKit Agents</code> <code>WebRTC</code> <code>SIP</code> <code>Gemini Live</code> <code>FastAPI</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Sa1f27/predictive-maintenance-mlops"><img src="https://huzaifah-dev.vercel.app/projects/predmaint-models.webp" alt="Predictive Maintenance: the champion and challenger models, the promotion gate and drift monitoring" width="100%" /></a>
