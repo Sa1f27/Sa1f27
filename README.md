@@ -51,7 +51,7 @@ Hyderabad, Feb to Aug 2025
     <td width="50%" valign="top">
       <a href="https://github.com/Sa1f27/Live-Agent"><img src="https://huzaifah-dev.vercel.app/projects/live-agent-call.webp?v=3" alt="Live Agent during a call: the voice drawn live, the project it is talking about and the time of the last reply" width="100%" /></a>
       <h3><a href="https://github.com/Sa1f27/Live-Agent">Live Agent</a></h3>
-      An open-source voice agent for the browser over WebRTC and the phone over SIP. You write the prompt and bring your LLM key and phone line. It tells a person from a voicemail and times every reply. <a href="https://huzaifah-dev.vercel.app/voice">Talk to the one that answers as me</a>.
+      An open-source voice agent for the browser over WebRTC and the phone over SIP. You write the prompt and bring your LLM key and phone line. It tells a person from a voicemail and times every reply. <a href="https://live-agent-xi.vercel.app">Open the site</a>, or <a href="https://huzaifah-dev.vercel.app/voice">talk to the one that answers as me</a>.
       <br /><br />
       <code>LiveKit Agents</code> <code>WebRTC</code> <code>SIP</code> <code>Gemini Live</code> <code>FastAPI</code>
     </td>
