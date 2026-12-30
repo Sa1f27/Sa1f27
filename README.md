@@ -10,7 +10,7 @@ You can find more on my [portfolio](https://huzaifah-dev.vercel.app), [LinkedIn]
 
 ## Experience
 
-### AI Engineer, Crypto Association Georgia
+### AI Voice Agent Developer, Crypto Association Georgia
 Remote, Jan 2026 to now
 
 Built the voice agents and backend for [Callixo](https://www.callixo.ai), the company's outbound AI calling platform: 50,000+ leads dialed a day, 100+ concurrent live calls, sub-second turns.
