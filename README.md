@@ -1,6 +1,6 @@
 <img src="https://huzaifah-dev.vercel.app/github-banner.png?v=3" alt="Huzaifah, AI engineer. AI agents, voice agents and backend systems." width="100%" />
 
-I build AI agents, LLM systems and the backends that run them in production. My specialty is voice agents, AI that holds real phone conversations at scale. Based in Hyderabad, India, working remotely.
+I build AI agents, LLM systems and the backends that run them in production. My specialty is [voice agents](https://live-agent-xi.vercel.app), AI that holds real phone conversations at scale. Based in Hyderabad, India, working remotely.
 
 You can find more on my [portfolio](https://huzaifah-dev.vercel.app), [LinkedIn](https://www.linkedin.com/in/huzaifah27) and [Medium](https://medium.com/@huzaif027), or reach me by [email](mailto:huzaif027@gmail.com).
 
